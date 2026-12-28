@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sentinel-toolkit"
+version = "0.1.0"
+description = "Defensive cybersecurity toolkit: password checks, hash ID, IOC extraction, log analysis, JWT decoding, URL triage, port scanning your own systems."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "EityQ" }]
+
+[project.scripts]
+sentinel = "sentinel.cli:main"
+
+[tool.setuptools]
+packages = ["sentinel"]
