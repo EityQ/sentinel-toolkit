@@ -117,6 +117,8 @@ Exit codes: `0` success, `1` runtime error or digest mismatch,
 
 ## Tests
 
+Full list of every test case: [TESTS.md](TESTS.md)
+
 ```bash
 python -m unittest discover -s tests
 ```
